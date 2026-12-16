@@ -26,7 +26,7 @@ if (hasGoogleServicesConfig) {
 
 android {
   namespace = "echo.music.iad1tya"
-  compileSdk = 36
+  compileSdk = 37
   ndkVersion = "28.2.13676358"
 
   defaultConfig {
