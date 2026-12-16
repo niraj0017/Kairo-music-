@@ -113,11 +113,11 @@ fun UpdateSettings(
           ),
           Material3SettingsItem(
             icon = painterResource(R.drawable.update),
-            title = { Text(stringResource(R.string.check_for_updates)) },
+            title = { Text(stringResource(R.string.manual_check_for_updates)) },
             description = {
               Text(
                 if (isCheckingForKairoUpdate) {
-                  stringResource(R.string.checking_for_updates)
+                  stringResource(R.string.kairo_checking_for_updates)
                 } else {
                   stringResource(R.string.check_for_updates_description)
                 },

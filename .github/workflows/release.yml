@@ -51,6 +51,8 @@ jobs:
               -keypass "$key_password" -alias "$key_alias" -keyalg RSA -keysize 3072 \
               -validity 10000 -dname "CN=Niraj Patil, OU=Kairo Music, O=Kairo Music, C=IN"
           fi
+          echo "::add-mask::$store_password"
+          echo "::add-mask::$key_password"
           {
             echo "KEYSTORE_FILE=$key_file"
             echo "KEYSTORE_PASSWORD=$store_password"

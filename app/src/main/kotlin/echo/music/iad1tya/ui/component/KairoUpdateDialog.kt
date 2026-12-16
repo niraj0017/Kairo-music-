@@ -20,7 +20,7 @@ fun KairoUpdateDialog(update: KairoUpdate, onDismiss: () -> Unit) {
 
   AlertDialog(
     onDismissRequest = onDismiss,
-    title = { Text(stringResource(R.string.update_available_title, update.versionName)) },
+    title = { Text(stringResource(R.string.kairo_update_available_title, update.versionName)) },
     text = {
       Text(
         text =

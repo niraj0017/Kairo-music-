@@ -474,12 +474,12 @@
     <string name="app_version">App version</string>
     <string name="developed_by_niraj_patil">Developed by Niraj Patil</string>
     <string name="source_repository">GitHub repository</string>
-    <string name="check_for_updates">Check for Updates</string>
+    <string name="manual_check_for_updates">Check for Updates</string>
     <string name="check_for_updates_description">Check whether a newer Kairo Music release is available</string>
-    <string name="checking_for_updates">Checking for updates…</string>
+    <string name="kairo_checking_for_updates">Checking for updates…</string>
     <string name="no_updates_available">Kairo Music is up to date</string>
     <string name="update_check_failed">Could not check for updates. Please try again later.</string>
-    <string name="update_available_title">Kairo Music %1$s is available</string>
+    <string name="kairo_update_available_title">Kairo Music %1$s is available</string>
     <string name="update_available_message">A newer version of Kairo Music is ready to download.</string>
     <string name="update_now">Update Now</string>
     <string name="not_now">Not now</string>
